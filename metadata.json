@@ -1,0 +1,5 @@
+{
+  "name": "Gestor de Citas y Recordatorios IA",
+  "description": "Un sistema inteligente para gestionar citas y enviar recordatorios automáticos personalizados a través de WhatsApp, utilizando IA para generar los mensajes. Optimiza la comunicación y reduce las inasistencias.",
+  "requestFramePermissions": []
+}
